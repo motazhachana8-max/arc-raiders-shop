@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ARC Raiders Shop</title>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .item {
+            border: 1px solid #444;
+            padding: 20px;
+            margin: 20px;
+            display: inline-block;
+            border-radius: 10px;
+        }
+
+        button {
+            background: red;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🔥 ARC Raiders Shop 🔥</h1>
+
+<div class="item">
+    <h2>Starter Pack</h2>
+    <p>5 Weapons + Armor</p>
+    <button onclick="buyItem('Starter Pack')">Buy</button>
+</div>
+
+<div class="item">
+    <h2>1000 Coins</h2>
+    <p>In-game currency</p>
+    <button onclick="buyItem('1000 Coins')">Buy</button>
+</div>
+
+<div class="item">
+    <h2>Legendary Skin</h2>
+    <p>Rare outfit</p>
+    <button onclick="buyItem('Skin')">Buy</button>
+</div>
+
+<script>
+function buyItem(item) {
+    alert("You bought: " + item);
+}
+</script>
+
+</body>
+</html>
